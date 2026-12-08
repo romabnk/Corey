@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vorey · Privacy</title>
+<meta name="theme-color" content="#0B1026">
+<meta name="description" content="How Vorey and Victor handle your data.">
+<link rel="icon" href="../join/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --night: #0B1026; --ivory: #F5F1E8; --dim: rgba(245,241,232,.7); --line: rgba(245,241,232,.16); --violet: #A78BFA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--night); color: var(--ivory); font: 400 15px/1.65 "Montserrat", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .page { max-width: 640px; margin: 0 auto; padding: calc(20px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom)); }
+  header { display: flex; align-items: center; justify-content: space-between; margin: 0 0 28px; }
+  header a { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ivory); font-weight: 600; letter-spacing: .3em; font-size: 15px; }
+  header img { width: 26px; height: 26px; object-fit: contain; }
+  nav button { background: none; border: 0; color: var(--dim); font: 600 13px/1 "Montserrat", sans-serif; padding: 8px 7px; border-radius: 8px; cursor: pointer; }
+  nav button[aria-pressed="true"] { color: var(--ivory); background: rgba(245,241,232,.1); }
+  h1 { font: 800 34px/1.1 "Bricolage Grotesque", sans-serif; margin: 0 0 6px; }
+  .updated { color: var(--dim); font-size: 13px; margin: 0 0 26px; }
+  h2 { font: 600 16px/1.3 "Montserrat", sans-serif; margin: 26px 0 8px; color: var(--violet); }
+  p, li { color: rgba(245,241,232,.88); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 0 0 6px; }
+  a { color: var(--ivory); }
+  .who { color: var(--dim); font-size: 13px; }
+  .back { display: inline-block; margin-top: 34px; color: var(--dim); }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <a href="/" id="home"><img src="../join/vorey_mark.png" alt="" width="26" height="26">VOREY</a>
+    <nav aria-label="Language">
+      <button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="fr">FR</button>
+    </nav>
+  </header>
+
+  <article lang="en" data-l="en">
+    <h1>Privacy</h1>
+    <p class="updated">Last updated: 8 December 2026</p>
+    <p>Vorey is a local recommendation app for Marbella. Victor, its artificial intelligence character, suggests one place at a time, chosen for you. Here is exactly what we do with your data, in plain words.</p>
+    <h2>Who is responsible</h2>
+    <p>VOREY APP, S.L. (NIF B05865837), registered office: Picasso Business Center, Plaza Villa de Castelldefels 4, 29006 Málaga, Spain. Contact: <a href="mailto:contact@vorey.app">contact@vorey.app</a>.</p>
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Your account</strong>: your email address, if you create an account.</li>
+      <li><strong>Your taste</strong>: your answers when you first meet Victor (your first name if you give it, your preferences, the places you already know, your mood of the moment).</li>
+      <li><strong>Your saved places</strong>.</li>
+      <li><strong>Your messages to Victor</strong>: they are sent to our server so Victor can answer. Our technical logs do not keep their text.</li>
+      <li><strong>Your location</strong>, only if you allow it, and only when you ask something, to work out distances. Our server does not keep it.</li>
+      <li><strong>Your voice</strong>, only if you use the microphone: it is turned into text, then kept nowhere.</li>
+      <li><strong>On your phone</strong>: a few settings (language, your answers) so the app remembers you.</li>
+      <li><strong>An anonymous usage measure</strong>: which screens are used, where people stop, and app errors. It contains no account, email, IP address or message text, and cannot recognise you from one visit to the next. Nothing is stored on your phone for it.</li>
+    </ul>
+    <h2>Why, and on what basis</h2>
+    <ul>
+      <li>To let Victor recommend the place that suits you, right now, and to keep your profile and places from one visit to the next. This is what you ask for when you use Vorey (performance of our contract with you).</li>
+      <li>Location and microphone: only with your permission, which you can withdraw at any time in your phone settings (consent).</li>
+    </ul>
+    <p>We never sell your data and never show it to venues. A venue never pays to be chosen by Victor.</p>
+    <h2>An artificial intelligence</h2>
+    <p>Victor is an artificial intelligence, and says so if you ask. His recommendations are suggestions: you are free to follow them or not, and they have no legal effect on you.</p>
+    <h2>Who helps us run Vorey</h2>
+    <ul>
+      <li><strong>Supabase</strong>: your account, profile and saved places. <span class="who">Paris, European Union.</span></li>
+      <li><strong>OpenAI</strong> (OpenAI Ireland Ltd.): writes Victor's answers and chooses the place. <span class="who">United States.</span></li>
+      <li><strong>Amazon Web Services</strong> (Bedrock): takes over if OpenAI does not answer. <span class="who">Frankfurt, European Union.</span></li>
+      <li><strong>Groq</strong>: Victor's last backup, and turns your voice into text. <span class="who">United States.</span></li>
+      <li><strong>Render</strong>: hosts Victor's server. <span class="who">United States.</span></li>
+    </ul>
+    <p>When data leaves the European Union, the transfer is protected by the safeguards of the GDPR (the European Commission's standard contractual clauses, included in each provider's data processing agreement). OpenAI does not use data sent through its API to train its models; it may keep it for up to 30 days for security, then deletes it.</p>
+    <h2>How long</h2>
+    <p>As long as your account exists. You can delete your account at any time from your profile ("Delete my account"): your profile, your memory with Victor and your saved places are deleted with it. The anonymous usage measure is kept for 13 months at most.</p>
+    <h2>Your rights</h2>
+    <p>You can access your data, correct it, delete it, export it, or object to its use, by writing to <a href="mailto:contact@vorey.app">contact@vorey.app</a>. You can also contact the Spanish data protection authority (AEPD, <a href="https://www.aepd.es">aepd.es</a>).</p>
+  </article>
+  <article lang="es" data-l="es">
+    <h1>Privacidad</h1>
+    <p class="updated">Última actualización: 8 de diciembre de 2026</p>
+    <p>Vorey es una app de recomendaciones locales en Marbella. Victor, su personaje de inteligencia artificial, te propone un solo lugar cada vez, elegido para ti. Esto es exactamente lo que hacemos con tus datos, con palabras sencillas.</p>
+    <h2>Quién es responsable</h2>
+    <p>VOREY APP, S.L. (NIF B05865837), domicilio social: Picasso Business Center, Plaza Villa de Castelldefels 4, 29006 Málaga, España. Contacto: <a href="mailto:contact@vorey.app">contact@vorey.app</a>.</p>
+    <h2>Qué recogemos</h2>
+    <ul>
+      <li><strong>Tu cuenta</strong>: tu dirección de e-mail, si creas una cuenta.</li>
+      <li><strong>Tus gustos</strong>: tus respuestas al conocer a Victor (tu nombre si lo das, tus preferencias, los lugares que ya conoces, tus ganas del momento).</li>
+      <li><strong>Tus lugares guardados</strong>.</li>
+      <li><strong>Tus mensajes a Victor</strong>: se envían a nuestro servidor para que Victor pueda responder. Nuestros registros técnicos no guardan su texto.</li>
+      <li><strong>Tu ubicación</strong>, solo si la autorizas, y solo cuando preguntas algo, para calcular distancias. Nuestro servidor no la guarda.</li>
+      <li><strong>Tu voz</strong>, solo si usas el micrófono: se convierte en texto y no se guarda en ningún sitio.</li>
+      <li><strong>En tu teléfono</strong>: algunos ajustes (idioma, tus respuestas) para que la app te recuerde.</li>
+      <li><strong>Una medición anónima del uso</strong>: qué pantallas se usan, dónde se detiene el recorrido y los errores de la app. No contiene ni tu cuenta, ni tu e-mail, ni tu dirección IP, ni el texto de tus mensajes, y no permite reconocerte de una visita a otra. No se guarda nada en tu teléfono para ello.</li>
+    </ul>
+    <h2>Para qué, y con qué base</h2>
+    <ul>
+      <li>Para que Victor te recomiende el lugar que te va, ahora, y para guardar tu perfil y tus lugares de una visita a otra. Es lo que pides al usar Vorey (ejecución de nuestro contrato contigo).</li>
+      <li>Ubicación y micrófono: solo con tu permiso, que puedes retirar cuando quieras en los ajustes de tu teléfono (consentimiento).</li>
+    </ul>
+    <p>Nunca vendemos tus datos ni los mostramos a los locales. Un local nunca paga para ser elegido por Victor.</p>
+    <h2>Una inteligencia artificial</h2>
+    <p>Victor es una inteligencia artificial, y lo dice si se lo preguntas. Sus recomendaciones son sugerencias: eres libre de seguirlas o no, y no tienen ningún efecto jurídico sobre ti.</p>
+    <h2>Quién nos ayuda a hacer funcionar Vorey</h2>
+    <ul>
+      <li><strong>Supabase</strong>: tu cuenta, tu perfil y tus lugares guardados. <span class="who">París, Unión Europea.</span></li>
+      <li><strong>OpenAI</strong> (OpenAI Ireland Ltd.): escribe las respuestas de Victor y elige el lugar. <span class="who">Estados Unidos.</span></li>
+      <li><strong>Amazon Web Services</strong> (Bedrock): toma el relevo si OpenAI no responde. <span class="who">Fráncfort, Unión Europea.</span></li>
+      <li><strong>Groq</strong>: último relevo de Victor, y convierte tu voz en texto. <span class="who">Estados Unidos.</span></li>
+      <li><strong>Render</strong>: aloja el servidor de Victor. <span class="who">Estados Unidos.</span></li>
+    </ul>
+    <p>Cuando los datos salen de la Unión Europea, la transferencia está protegida por las garantías del RGPD (las cláusulas contractuales tipo de la Comisión Europea, incluidas en el acuerdo de tratamiento de datos de cada proveedor). OpenAI no usa los datos enviados por su API para entrenar sus modelos; puede conservarlos hasta 30 días por seguridad y después los borra.</p>
+    <h2>Cuánto tiempo</h2>
+    <p>Mientras exista tu cuenta. Puedes borrar tu cuenta cuando quieras desde tu perfil («Borrar mi cuenta»): tu perfil, tu memoria con Victor y tus lugares guardados se borran con ella. La medición anónima del uso se conserva 13 meses como máximo.</p>
+    <h2>Tus derechos</h2>
+    <p>Puedes acceder a tus datos, corregirlos, borrarlos, exportarlos u oponerte a su uso escribiendo a <a href="mailto:contact@vorey.app">contact@vorey.app</a>. También puedes acudir a la Agencia Española de Protección de Datos (AEPD, <a href="https://www.aepd.es">aepd.es</a>).</p>
+  </article>
+  <article lang="fr" data-l="fr">
+    <h1>Confidentialité</h1>
+    <p class="updated">Dernière mise à jour : 8 décembre 2026</p>
+    <p>Vorey est une application de recommandation locale à Marbella. Victor, son personnage d’intelligence artificielle, vous propose un seul lieu à la fois, choisi pour vous. Voici exactement ce que nous faisons de vos données, en mots simples.</p>
+    <h2>Qui est responsable</h2>
+    <p>VOREY APP, S.L. (NIF B05865837), domicile social : Picasso Business Center, Plaza Villa de Castelldefels 4, 29006 Málaga, Espagne. Contact : <a href="mailto:contact@vorey.app">contact@vorey.app</a>.</p>
+    <h2>Ce que nous collectons</h2>
+    <ul>
+      <li><strong>Votre compte</strong> : votre adresse e-mail, si vous créez un compte.</li>
+      <li><strong>Vos goûts</strong> : vos réponses à la rencontre avec Victor (votre prénom si vous le donnez, vos préférences, les lieux que vous connaissez déjà, votre envie du moment).</li>
+      <li><strong>Vos lieux enregistrés</strong>.</li>
+      <li><strong>Vos messages à Victor</strong> : ils sont envoyés à notre serveur pour qu’il puisse vous répondre. Nos journaux techniques ne gardent pas leur texte.</li>
+      <li><strong>Votre position</strong>, seulement si vous l’autorisez, et seulement au moment où vous posez une question, pour calculer les distances. Notre serveur ne la conserve pas.</li>
+      <li><strong>Votre voix</strong>, seulement si vous utilisez le micro : elle est transformée en texte, puis n’est conservée nulle part.</li>
+      <li><strong>Sur votre téléphone</strong> : quelques réglages (langue, vos réponses) pour que l’app se souvienne de vous.</li>
+      <li><strong>Une mesure anonyme de l’usage</strong> : quels écrans sont utilisés, où le parcours s’arrête, et les erreurs de l’app. Elle ne contient ni votre compte, ni votre e-mail, ni votre adresse IP, ni le texte de vos messages, et ne permet pas de vous reconnaître d’une visite à l’autre. Rien n’est écrit sur votre téléphone pour cela.</li>
+    </ul>
+    <h2>Pourquoi, et sur quelle base</h2>
+    <ul>
+      <li>Pour que Victor vous recommande le lieu qui vous correspond, maintenant, et pour garder votre profil et vos lieux d’une visite à l’autre. C’est ce que vous demandez en utilisant Vorey (exécution de notre contrat avec vous).</li>
+      <li>Position et micro : seulement avec votre autorisation, que vous pouvez retirer à tout moment dans les réglages de votre téléphone (consentement).</li>
+    </ul>
+    <p>Nous ne vendons jamais vos données et nous ne les montrons jamais aux lieux. Un lieu ne paie jamais pour être choisi par Victor.</p>
+    <h2>Une intelligence artificielle</h2>
+    <p>Victor est une intelligence artificielle, et il le dit si on le lui demande. Ses recommandations sont des suggestions : vous restez libre de les suivre ou non, et elles n’ont aucun effet juridique sur vous.</p>
+    <h2>Qui nous aide à faire tourner Vorey</h2>
+    <ul>
+      <li><strong>Supabase</strong> : votre compte, votre profil, vos lieux enregistrés. <span class="who">Paris, Union européenne.</span></li>
+      <li><strong>OpenAI</strong> (OpenAI Ireland Ltd.) : écrit les réponses de Victor et choisit le lieu. <span class="who">États-Unis.</span></li>
+      <li><strong>Amazon Web Services</strong> (Bedrock) : prend le relais si OpenAI ne répond pas. <span class="who">Francfort, Union européenne.</span></li>
+      <li><strong>Groq</strong> : dernier relais de Victor, et transforme votre voix en texte. <span class="who">États-Unis.</span></li>
+      <li><strong>Render</strong> : héberge le serveur de Victor. <span class="who">États-Unis.</span></li>
+    </ul>
+    <p>Quand des données quittent l’Union européenne, ce transfert est encadré par les garanties du RGPD (les clauses contractuelles types de la Commission européenne, incluses dans l’accord de traitement des données de chaque service). OpenAI n’utilise pas les données envoyées par son API pour entraîner ses modèles ; il peut les garder jusqu’à 30 jours pour la sécurité, puis les supprime.</p>
+    <h2>Combien de temps</h2>
+    <p>Tant que votre compte existe. Vous pouvez supprimer votre compte à tout moment depuis votre profil (« Supprimer mon compte ») : votre profil, votre mémoire auprès de Victor et vos lieux enregistrés sont supprimés avec lui. La mesure anonyme de l’usage est conservée 13 mois au plus.</p>
+    <h2>Vos droits</h2>
+    <p>Vous pouvez accéder à vos données, les corriger, les effacer, les exporter, ou vous opposer à leur utilisation, en écrivant à <a href="mailto:contact@vorey.app">contact@vorey.app</a>. Vous pouvez aussi saisir l’autorité espagnole de protection des données (AEPD, <a href="https://www.aepd.es">aepd.es</a>).</p>
+  </article>
+
+  <a class="back" id="back" href="/"></a>
+</div>
+<script>
+  // Langue : ?lang=, sinon celle choisie sur la page, sinon celle du téléphone.
+  (() => {
+    const BACK = { en: '← Back to Vorey', es: '← Volver a Vorey', fr: '← Retour à Vorey' };
+    let saved = null; try { saved = localStorage.getItem('vorey_privacy_lang'); } catch {}
+    const wanted = [new URLSearchParams(location.search).get('lang'), saved, ...(navigator.languages || [navigator.language])];
+    let lang = 'en';
+    for (const l of wanted) { const k = (l || '').slice(0, 2).toLowerCase(); if (BACK[k]) { lang = k; break; } }
+    const show = l => {
+      lang = l; document.documentElement.lang = l;
+      document.querySelectorAll('[data-l]').forEach(a => { a.hidden = a.dataset.l !== l; });
+      document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+      document.getElementById('back').textContent = BACK[l];
+      document.title = { en: 'Vorey · Privacy', es: 'Vorey · Privacidad', fr: 'Vorey · Confidentialité' }[l];
+    };
+    document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => show(b.dataset.lang)));
+    show(lang);
+  })();
+</script>
+</body>
+</html>
