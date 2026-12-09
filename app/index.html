@@ -150,7 +150,14 @@
     <div class="piste"><i></i></div>
   </div>
   <script>
-    // Il s'efface dès que Flutter a posé sa vue, et pas une image avant.
+    // IL S'EFFACE QUAND LE PREMIER ÉCRAN EST PEINT, pas avant.
+    //
+    // Avant (29 novembre 2026), il partait dès que Flutter posait sa vue
+    // (<flutter-view>) : or la vue arrive vide, pendant que l'app charge
+    // encore la base, la langue et les polices. Résultat au lancement :
+    // un écran noir entre le voile et l'app. Flutter annonce sa première
+    // image avec l'évènement « flutter-first-frame » : c'est lui qu'on
+    // attend.
     (function () {
       var voile = document.getElementById('vorey-attente');
       if (!voile) return;
@@ -161,16 +168,12 @@
           if (voile && voile.parentNode) voile.parentNode.removeChild(voile);
         }, 500);
       }
-      if (document.querySelector('flutter-view')) { partir(); return; }
-      var oeil = new MutationObserver(function () {
-        if (document.querySelector('flutter-view')) { oeil.disconnect(); partir(); }
-      });
-      oeil.observe(document.body, { childList: true, subtree: true });
+      window.addEventListener('flutter-first-frame', partir, { once: true });
       // FILET DE SÉCURITÉ : si Flutter ne démarre jamais, le voile ne
       // doit pas rester là à tourner pour l'éternité.
-      setTimeout(function () { oeil.disconnect(); partir(); }, 60000);
+      setTimeout(partir, 60000);
     })();
   </script>
-  <script src="flutter_bootstrap.js?v=20261022142504" async></script>
+  <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
